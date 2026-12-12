@@ -1,4 +1,4 @@
-const SECRET_WORD = "miniganki";
+
 
 const lockScreen = document.querySelector("#lockScreen");
 const loveSite = document.querySelector("#loveSite");
@@ -15,6 +15,7 @@ const nextBookPage = document.querySelector("#nextBookPage");
 const answerButtons = document.querySelector("#answerButtons");
 const yesButton = document.querySelector("#yesButton");
 const noButton = document.querySelector("#noButton");
+const SECRET_WORD = "miniganki";
 const voiceNotes = document.querySelectorAll("[data-voice-note]");
 const bookVoiceNote = document.querySelector(".book-voice-note");
 const bookVoiceAudio = bookVoiceNote?.querySelector("audio");
