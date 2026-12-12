@@ -15,7 +15,7 @@ const nextBookPage = document.querySelector("#nextBookPage");
 const answerButtons = document.querySelector("#answerButtons");
 const yesButton = document.querySelector("#yesButton");
 const noButton = document.querySelector("#noButton");
-const SECRET_WORD = "miniganki";
+const theWord = "miniganki";
 const voiceNotes = document.querySelectorAll("[data-voice-note]");
 const bookVoiceNote = document.querySelector(".book-voice-note");
 const bookVoiceAudio = bookVoiceNote?.querySelector("audio");
@@ -90,7 +90,7 @@ function unlock() {
 
 passForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  if (password.value.trim().toLowerCase() === SECRET_WORD) {
+  if (password.value.trim().toLowerCase() === theWord) {
     errorMessage.textContent = "";
     unlock();
     return;
